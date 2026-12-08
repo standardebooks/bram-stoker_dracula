@@ -31,15 +31,15 @@
 		<dc:title id="title">Dracula</dc:title>
 		<meta property="file-as" refines="#title">Dracula</meta>
 		<dc:subject id="subject-1">Dracula, Count (Fictitious character)--Fiction</dc:subject>
-		<dc:subject id="subject-2">Transylvania (Romania)--Fiction</dc:subject>
-		<dc:subject id="subject-3">Vampires--Fiction</dc:subject>
-		<dc:subject id="subject-4">Whitby (England)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008102387</meta>
+		<dc:subject id="subject-2">Transylvania (Romania)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008117290</meta>
+		<dc:subject id="subject-3">Vampires--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008113166</meta>
+		<dc:subject id="subject-4">Whitby (England)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
